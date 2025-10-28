@@ -1,0 +1,35 @@
+{
+    "name": "calendar-clone-backend",
+    "version": "1.0.0",
+    "description": "Backend API for Google Calendar Clone",
+    "main": "dist/index.js",
+    "scripts": {
+        "dev": "tsc --watch & nodemon --watch dist dist/index.js",
+        "dev:ts": "nodemon",
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "prisma:generate": "prisma generate",
+        "prisma:migrate": "prisma migrate dev",
+        "prisma:studio": "prisma studio",
+        "seed": "ts-node src/seed.ts"
+    },
+    "keywords": ["calendar", "api", "express", "typescript"],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@prisma/client": "^6.18.0",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "zod": "^4.1.12"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.4",
+        "@types/node": "^24.9.1",
+        "nodemon": "^3.1.10",
+        "prisma": "^6.18.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3"
+    }
+}
